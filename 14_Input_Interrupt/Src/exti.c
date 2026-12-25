@@ -30,10 +30,10 @@ void pc13_exti_init (void)
 	SYSCFG->EXTICR[3] |= (1U<<5);
 
 	//unmask EXTI13
-	EXTI->IMR |= (1U<<13);
+	EXTI->IMR1 |= (1U<<13);
 
 	//Select falling edge trigger
-	EXTI->FTSR |= (1U<<13);
+	EXTI->FTSR1 |= (1U<<13);
 
 	//Enable EXTI line in NVIC
 	NVIC_EnableIRQ(EXTI15_10_IRQn);
